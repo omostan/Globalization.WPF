@@ -1,0 +1,2510 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-03-06T10:56:09.3375523Z",
+  "analysisEndTime": "2026-03-06T10:56:10.4084277Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 2,
+      "issues": 7,
+      "incidents": 107,
+      "effort": 107
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 78,
+        "Optional": 0,
+        "Potential": 29,
+        "Information": 0
+      },
+      "category": {
+        "Project": 4,
+        "Api": 103
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "WPF_Globalization\\WPF_Globalization.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 79,
+      "properties": {
+        "appName": "WPF_Globalization",
+        "projectKind": "ClassicWpf",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 9,
+        "linesTotal": 328,
+        "linesOfCode": 328,
+        "totalApiScanned": 341,
+        "minLinesOfCodeToChange": 77,
+        "maxLinesOfCodeToChange": 77
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "2a5ad2c5-d6a6-455c-a5d9-10e2e4782f61",
+          "ruleId": "Project.0001",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "WPF_Globalization\\WPF_Globalization.csproj"
+          }
+        },
+        {
+          "incidentId": "f7ea6d59-37ef-422d-8135-a0f9bd63ece2",
+          "ruleId": "Project.0002",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+              "protected": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\WPF_Globalization.csproj",
+            "snippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+            "protectedSnippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+            "properties": {
+              "CurrentTargetFramework": ".NETFramework,Version=v4.8",
+              "RecommendedTargetFramework": "net10.0-windows"
+            }
+          }
+        },
+        {
+          "incidentId": "8fb80936-559a-4a3d-866d-36df76f1a2a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "InternalTypeHelper",
+              "protected": "M:System.Windows.Markup.InternalTypeHelper.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\GeneratedInternalTypeHelper.g.i.cs",
+            "snippet": "InternalTypeHelper",
+            "protectedSnippet": "M:System.Windows.Markup.InternalTypeHelper.#ctor",
+            "label": "M:System.Windows.Markup.InternalTypeHelper.#ctor",
+            "line": 19,
+            "column": 76
+          }
+        },
+        {
+          "incidentId": "8f07b77c-6e1c-47da-83c8-1342c10288a0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "InternalTypeHelper",
+              "protected": "T:System.Windows.Markup.InternalTypeHelper"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\GeneratedInternalTypeHelper.g.i.cs",
+            "snippet": "InternalTypeHelper",
+            "protectedSnippet": "T:System.Windows.Markup.InternalTypeHelper",
+            "label": "T:System.Windows.Markup.InternalTypeHelper",
+            "line": 19,
+            "column": 76
+          }
+        },
+        {
+          "incidentId": "4e7a6fcb-9a08-48b6-b53b-d46aa6655fa2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "M:System.Configuration.ApplicationSettingsBase.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "label": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "46776719-fa39-4c24-8de8-b46debad34d4",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "T:System.Configuration.ApplicationSettingsBase"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "T:System.Configuration.ApplicationSettingsBase",
+            "label": "T:System.Configuration.ApplicationSettingsBase",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "e8b978c7-e5c6-4602-af16-0252cf994309",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ImportMany(typeof(ResourceDictionary))",
+              "protected": "M:System.ComponentModel.Composition.ImportManyAttribute.#ctor(System.Type)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\ViewModel\\ImportModule.cs",
+            "snippet": "ImportMany(typeof(ResourceDictionary))",
+            "protectedSnippet": "M:System.ComponentModel.Composition.ImportManyAttribute.#ctor(System.Type)",
+            "label": "M:System.ComponentModel.Composition.ImportManyAttribute.#ctor(System.Type)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 11,
+            "column": 3
+          }
+        },
+        {
+          "incidentId": "ec39782c-f5fc-42c4-bcb3-9c0dced8fab2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ImportMany(typeof(ResourceDictionary))",
+              "protected": "T:System.ComponentModel.Composition.ImportManyAttribute"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\ViewModel\\ImportModule.cs",
+            "snippet": "ImportMany(typeof(ResourceDictionary))",
+            "protectedSnippet": "T:System.ComponentModel.Composition.ImportManyAttribute",
+            "label": "T:System.ComponentModel.Composition.ImportManyAttribute",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 11,
+            "column": 3
+          }
+        },
+        {
+          "incidentId": "1a8c9fa4-79eb-4a08-9408-908c832ef7c4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "T:System.Windows.MessageBox"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "T:System.Windows.MessageBox",
+            "label": "T:System.Windows.MessageBox",
+            "line": 57,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "b44ca231-c7b6-4f65-a00e-9a0439b8454c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "T:System.Windows.MessageBoxResult"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "T:System.Windows.MessageBoxResult",
+            "label": "T:System.Windows.MessageBoxResult",
+            "line": 57,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "46214297-3cc6-4d9a-8169-7e59cd2181b5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "M:System.Windows.MessageBox.Show(System.String)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "M:System.Windows.MessageBox.Show(System.String)",
+            "label": "M:System.Windows.MessageBox.Show(System.String)",
+            "line": 57,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "7ab3bcbb-e721-4eb8-8a56-21e2088f3af6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 52,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "de77d6b5-19fa-4b5d-8c20-302c99835ca3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 52,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "10a0b008-756d-4bbb-8931-05d712f93e79",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+              "protected": "P:System.Windows.Application.Resources"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+            "protectedSnippet": "P:System.Windows.Application.Resources",
+            "label": "P:System.Windows.Application.Resources",
+            "line": 52,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "1c84a5e4-233e-4542-9b0e-986f543af0fb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+              "protected": "P:System.Windows.ResourceDictionary.MergedDictionaries"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "this.Resources.MergedDictionaries.Add(dictionary.Value);",
+            "protectedSnippet": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "label": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "line": 52,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "fdd0131e-b5f8-4835-8707-9a9d36e9c96a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (dictionary?.Value != null)\r\n\t\t\t\t{\r\n\t\t\t\t\tthis.Resources.MergedDictionaries.Add(dictionary.Value);\r\n\t\t\t\t}",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "if (dictionary?.Value != null)\r\n\t\t\t\t{\r\n\t\t\t\t\tthis.Resources.MergedDictionaries.Add(dictionary.Value);\r\n\t\t\t\t}",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 50,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "81947db0-35ec-4b90-af60-9e1566195a73",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "T:System.Windows.MessageBox"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "T:System.Windows.MessageBox",
+            "label": "T:System.Windows.MessageBox",
+            "line": 34,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "208954d3-5e15-4a24-8db5-4bdd3fe7e610",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "T:System.Windows.MessageBoxResult"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "T:System.Windows.MessageBoxResult",
+            "label": "T:System.Windows.MessageBoxResult",
+            "line": 34,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a37f3b7c-f946-479b-97b4-6839612de659",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+              "protected": "M:System.Windows.MessageBox.Show(System.String)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "MessageBox.Show(\u0022An error occurred: \u0022 \u002B ex.Message);",
+            "protectedSnippet": "M:System.Windows.MessageBox.Show(System.String)",
+            "label": "M:System.Windows.MessageBox.Show(System.String)",
+            "line": 34,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "63f22816-1311-48d4-85a1-60b8791e9760",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "container.ComposeParts(BaseModel.Instance.ImportCatalog);",
+              "protected": "T:System.ComponentModel.Composition.AttributedModelServices"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "container.ComposeParts(BaseModel.Instance.ImportCatalog);",
+            "protectedSnippet": "T:System.ComponentModel.Composition.AttributedModelServices",
+            "label": "T:System.ComponentModel.Composition.AttributedModelServices",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 29,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "d2f65b18-4d40-413c-9776-218122798730",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "container.ComposeParts(BaseModel.Instance.ImportCatalog);",
+              "protected": "M:System.ComponentModel.Composition.AttributedModelServices.ComposeParts(System.ComponentModel.Composition.Hosting.CompositionContainer,System.Object[])"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "container.ComposeParts(BaseModel.Instance.ImportCatalog);",
+            "protectedSnippet": "M:System.ComponentModel.Composition.AttributedModelServices.ComposeParts(System.ComponentModel.Composition.Hosting.CompositionContainer,System.Object[])",
+            "label": "M:System.ComponentModel.Composition.AttributedModelServices.ComposeParts(System.ComponentModel.Composition.Hosting.CompositionContainer,System.Object[])",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 29,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "7029b603-e41b-432d-aa15-5c9999c20eae",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "CompositionContainer container = new CompositionContainer(catalog);",
+              "protected": "T:System.ComponentModel.Composition.Hosting.CompositionContainer"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "CompositionContainer container = new CompositionContainer(catalog);",
+            "protectedSnippet": "T:System.ComponentModel.Composition.Hosting.CompositionContainer",
+            "label": "T:System.ComponentModel.Composition.Hosting.CompositionContainer",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 28,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "dff4fc38-d319-40c7-ba99-9747e8efda35",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "CompositionContainer container = new CompositionContainer(catalog);",
+              "protected": "M:System.ComponentModel.Composition.Hosting.CompositionContainer.#ctor(System.ComponentModel.Composition.Primitives.ComposablePartCatalog,System.ComponentModel.Composition.Hosting.ExportProvider[])"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "CompositionContainer container = new CompositionContainer(catalog);",
+            "protectedSnippet": "M:System.ComponentModel.Composition.Hosting.CompositionContainer.#ctor(System.ComponentModel.Composition.Primitives.ComposablePartCatalog,System.ComponentModel.Composition.Hosting.ExportProvider[])",
+            "label": "M:System.ComponentModel.Composition.Hosting.CompositionContainer.#ctor(System.ComponentModel.Composition.Primitives.ComposablePartCatalog,System.ComponentModel.Composition.Hosting.ExportProvider[])",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 28,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "d25648d6-3d3a-483b-ba81-fb7eb961389b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DirectoryCatalog catalog = new DirectoryCatalog(path);",
+              "protected": "T:System.ComponentModel.Composition.Hosting.DirectoryCatalog"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "DirectoryCatalog catalog = new DirectoryCatalog(path);",
+            "protectedSnippet": "T:System.ComponentModel.Composition.Hosting.DirectoryCatalog",
+            "label": "T:System.ComponentModel.Composition.Hosting.DirectoryCatalog",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 27,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "f85b9098-c00f-48ae-a2b1-9ee1ac449f66",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DirectoryCatalog catalog = new DirectoryCatalog(path);",
+              "protected": "M:System.ComponentModel.Composition.Hosting.DirectoryCatalog.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "DirectoryCatalog catalog = new DirectoryCatalog(path);",
+            "protectedSnippet": "M:System.ComponentModel.Composition.Hosting.DirectoryCatalog.#ctor(System.String)",
+            "label": "M:System.ComponentModel.Composition.Hosting.DirectoryCatalog.#ctor(System.String)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 27,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "315d06bd-69c0-4e2b-8fd3-d29a9e7b0280",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "protected override void OnStartup(StartupEventArgs e)",
+              "protected": "T:System.Windows.StartupEventArgs"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\App.xaml.cs",
+            "snippet": "protected override void OnStartup(StartupEventArgs e)",
+            "protectedSnippet": "T:System.Windows.StartupEventArgs",
+            "label": "T:System.Windows.StartupEventArgs",
+            "line": 16,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "3d1cc070-2812-4464-be95-2cf4cdc7f783",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "app.Run();",
+              "protected": "M:System.Windows.Application.Run"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "app.Run();",
+            "protectedSnippet": "M:System.Windows.Application.Run",
+            "label": "M:System.Windows.Application.Run",
+            "line": 64,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "705b165f-7b71-417e-8a99-1f92624dc3f1",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 49,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "83b8a0b3-e8c3-4579-b402-a4f5817af30b",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 49,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f28f17e9-f91a-4c09-9f7f-2fd1caf09e99",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 49,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "28160efb-e6fc-4e73-b6a0-c904670d9ad1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "P:System.Windows.Application.StartupUri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "P:System.Windows.Application.StartupUri",
+            "label": "P:System.Windows.Application.StartupUri",
+            "line": 49,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "77902944-1e77-48e2-a6be-dd202251484c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application",
+              "protected": "M:System.Windows.Application.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "Application",
+            "protectedSnippet": "M:System.Windows.Application.#ctor",
+            "label": "M:System.Windows.Application.#ctor",
+            "line": 39,
+            "column": 46
+          }
+        },
+        {
+          "incidentId": "4e28f889-d57b-47f7-9bfd-5aee220e91dd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\App.g.i.cs",
+            "snippet": "Application",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 39,
+            "column": 46
+          }
+        },
+        {
+          "incidentId": "1f0b742a-c5d7-4784-ac15-5435ece077fd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void LanguageComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)",
+              "protected": "T:System.Windows.Controls.SelectionChangedEventArgs"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "private void LanguageComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.Controls.SelectionChangedEventArgs",
+            "label": "T:System.Windows.Controls.SelectionChangedEventArgs",
+            "line": 23,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "42d1ba52-b0bb-45a2-bcd1-0ba8561730ec",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Markup.XmlLanguage"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Markup.XmlLanguage",
+            "label": "T:System.Windows.Markup.XmlLanguage",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "66030e5c-c9cb-43c8-ae9a-ef6f38b144c1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Markup.XmlLanguage"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Markup.XmlLanguage",
+            "label": "T:System.Windows.Markup.XmlLanguage",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "35b7f68e-cd41-4750-88e8-217b760a2e37",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "M:System.Windows.Markup.XmlLanguage.GetLanguage(System.String)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "M:System.Windows.Markup.XmlLanguage.GetLanguage(System.String)",
+            "label": "M:System.Windows.Markup.XmlLanguage.GetLanguage(System.String)",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "9694e0dd-2705-436f-bd18-ddfead3c3a7d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "df33117b-5882-4d17-99ca-ee19ed9aa1b0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "fef29af6-fa8b-42d4-b69e-0c95a712c6ae",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "P:System.Windows.Application.Current"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "P:System.Windows.Application.Current",
+            "label": "P:System.Windows.Application.Current",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "7c4d8231-c888-49bb-82cf-2193dbf12ab3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Window"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Window",
+            "label": "T:System.Windows.Window",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1b7ac3a3-9558-4ee2-8cbe-7677cf25f0fa",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "P:System.Windows.Application.MainWindow"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "P:System.Windows.Application.MainWindow",
+            "label": "P:System.Windows.Application.MainWindow",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a6cfac93-10c4-4d92-9245-4e9fd14f48f1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "T:System.Windows.Markup.XmlLanguage"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "T:System.Windows.Markup.XmlLanguage",
+            "label": "T:System.Windows.Markup.XmlLanguage",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6af0e222-4f74-4b63-aad9-9fcdaa8495ba",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+              "protected": "P:System.Windows.FrameworkElement.Language"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);",
+            "protectedSnippet": "P:System.Windows.FrameworkElement.Language",
+            "label": "P:System.Windows.FrameworkElement.Language",
+            "line": 47,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "2a5198d3-0899-400e-a98c-7f3c7352c739",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 45,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f7c3886c-11d8-45e0-b44f-27e8f2665289",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 45,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9c12f7cd-84ea-44e2-b250-005018993a82",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+              "protected": "P:System.Windows.Application.Current"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+            "protectedSnippet": "P:System.Windows.Application.Current",
+            "label": "P:System.Windows.Application.Current",
+            "line": 45,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9a45e377-092f-4e9f-a5b6-5bdc2e7d5418",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+              "protected": "T:System.Windows.Window"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+            "protectedSnippet": "T:System.Windows.Window",
+            "label": "T:System.Windows.Window",
+            "line": 45,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7bd4b5c5-6d48-469e-8897-901b3ee874d9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+              "protected": "P:System.Windows.Application.MainWindow"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "if (Application.Current.MainWindow != null)\r\n            {\r\n                Application.Current.MainWindow.Language = XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag);\r\n            }",
+            "protectedSnippet": "P:System.Windows.Application.MainWindow",
+            "label": "P:System.Windows.Application.MainWindow",
+            "line": 45,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b9a0b09e-cc4a-48f9-a70c-dccd5b82f58e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "6928e73c-069a-4a71-a1dd-efa6cc6baae4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d3b6d299-b4e3-4620-87f6-d464be79d979",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c3e4a85f-9e71-40f4-ad57-f8a80cbe600b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "P:System.Windows.Application.Current"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.Application.Current",
+            "label": "P:System.Windows.Application.Current",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "837d6748-1fdb-48d8-b138-d65c66e78050",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "6304cff4-7059-48c8-adc3-6e05d0e1faec",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "P:System.Windows.Application.Resources"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.Application.Resources",
+            "label": "P:System.Windows.Application.Resources",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "8587c298-120f-46ec-afb1-dc889998ecd1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+              "protected": "P:System.Windows.ResourceDictionary.MergedDictionaries"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Add(currentResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "label": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "32a5b8b6-83e5-48bd-ac09-92cee321c100",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e3708dba-e26e-4971-b46f-21503979b8f3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "653a3462-7017-4d55-91c7-c8591f2ed1ab",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "908f7ef5-07aa-4725-baf0-f3ce07582616",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "P:System.Windows.Application.Current"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.Application.Current",
+            "label": "P:System.Windows.Application.Current",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3b597bef-883f-4b1c-9a98-f0f1c7080c3d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "01859757-f98d-486c-9489-91ee12499fc2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "P:System.Windows.Application.Resources"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.Application.Resources",
+            "label": "P:System.Windows.Application.Resources",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "25dc6b69-a95b-4273-8296-b30ac321df21",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+              "protected": "P:System.Windows.ResourceDictionary.MergedDictionaries"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "Application.Current.Resources.MergedDictionaries.Remove(previousResourceDictionary.Value);",
+            "protectedSnippet": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "label": "P:System.Windows.ResourceDictionary.MergedDictionaries",
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e3b0bfcd-9bae-43ad-b43b-053f319c6b19",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DataContext = _vm;",
+              "protected": "P:System.Windows.FrameworkElement.DataContext"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "DataContext = _vm;",
+            "protectedSnippet": "P:System.Windows.FrameworkElement.DataContext",
+            "label": "P:System.Windows.FrameworkElement.DataContext",
+            "line": 20,
+            "column": 3
+          }
+        },
+        {
+          "incidentId": "ea4d226f-dc16-4e04-a855-0b69652fd263",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public MainWindow()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t\t_vm = new MainWindowViewModel();\r\n\t\t\tDataContext = _vm;\r\n\t\t}",
+              "protected": "M:System.Windows.Window.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "public MainWindow()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t\t_vm = new MainWindowViewModel();\r\n\t\t\tDataContext = _vm;\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.Window.#ctor",
+            "label": "M:System.Windows.Window.#ctor",
+            "line": 16,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "1c28e06f-d2b1-4a59-9084-fc024d148946",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+              "protected": "T:System.Windows.Controls.ComboBox"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+            "protectedSnippet": "T:System.Windows.Controls.ComboBox",
+            "label": "T:System.Windows.Controls.ComboBox",
+            "line": 84,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b933f084-df2b-4164-98e2-cc7c6ba1b51e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+              "protected": "T:System.Windows.Controls.SelectionChangedEventHandler"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+            "protectedSnippet": "T:System.Windows.Controls.SelectionChangedEventHandler",
+            "label": "T:System.Windows.Controls.SelectionChangedEventHandler",
+            "line": 84,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "573c1668-9e0e-43fa-b8f8-4894a4fc3a41",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+              "protected": "T:System.Windows.Controls.SelectionChangedEventHandler"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+            "protectedSnippet": "T:System.Windows.Controls.SelectionChangedEventHandler",
+            "label": "T:System.Windows.Controls.SelectionChangedEventHandler",
+            "line": 84,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "136e0a02-b3bb-46d7-9cb2-53953ac16419",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+              "protected": "E:System.Windows.Controls.Primitives.Selector.SelectionChanged"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "this.LanguageComboBox.SelectionChanged \u002B= new System.Windows.Controls.SelectionChangedEventHandler(this.LanguageComboBox_SelectionChanged);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.Selector.SelectionChanged",
+            "label": "E:System.Windows.Controls.Primitives.Selector.SelectionChanged",
+            "line": 84,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "79d14d04-5a71-4760-b939-aa394aa8e3a3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.LanguageComboBox = ((System.Windows.Controls.ComboBox)(target));",
+              "protected": "T:System.Windows.Controls.ComboBox"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "this.LanguageComboBox = ((System.Windows.Controls.ComboBox)(target));",
+            "protectedSnippet": "T:System.Windows.Controls.ComboBox",
+            "label": "T:System.Windows.Controls.ComboBox",
+            "line": 81,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "677243eb-8dba-46c2-91ae-cfbf682fe714",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 65,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b65551b1-75a5-46d1-a7d1-6d28ada287df",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "label": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "line": 65,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "019c4e76-e25a-4019-b6de-0f02f4fba5df",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 62,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b808c7dd-54c9-4a0d-a8c7-dddf416d85fb",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 62,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3f3594d4-2b51-4224-9690-65ea32d72a51",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "LanguageComboBox",
+              "protected": "T:System.Windows.Controls.ComboBox"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "LanguageComboBox",
+            "protectedSnippet": "T:System.Windows.Controls.ComboBox",
+            "label": "T:System.Windows.Controls.ComboBox",
+            "line": 45,
+            "column": 50
+          }
+        },
+        {
+          "incidentId": "4b9c9f98-209f-4b5f-9d90-a128b29976b5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DataContext = _vm;",
+              "protected": "P:System.Windows.FrameworkElement.DataContext"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "DataContext = _vm;",
+            "protectedSnippet": "P:System.Windows.FrameworkElement.DataContext",
+            "label": "P:System.Windows.FrameworkElement.DataContext",
+            "line": 20,
+            "column": 3
+          }
+        },
+        {
+          "incidentId": "22f72e8a-f348-45fb-906e-dca585ee1e2c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public MainWindow()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t\t_vm = new MainWindowViewModel();\r\n\t\t\tDataContext = _vm;\r\n\t\t}",
+              "protected": "M:System.Windows.Window.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\MainWindow.xaml.cs",
+            "snippet": "public MainWindow()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t\t_vm = new MainWindowViewModel();\r\n\t\t\tDataContext = _vm;\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.Window.#ctor",
+            "label": "M:System.Windows.Window.#ctor",
+            "line": 16,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "709b45f4-1b31-4f45-972d-9d1d4337eece",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IComponentConnector",
+              "protected": "T:System.Windows.Markup.IComponentConnector"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "IComponentConnector",
+            "protectedSnippet": "T:System.Windows.Markup.IComponentConnector",
+            "label": "T:System.Windows.Markup.IComponentConnector",
+            "line": 40,
+            "column": 83
+          }
+        },
+        {
+          "incidentId": "041a74d3-629f-49a9-b669-943da10bee4f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization\\WPF_Globalization.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Window",
+              "protected": "T:System.Windows.Window"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization\\obj\\x86\\Debug\\MainWindow.g.i.cs",
+            "snippet": "Window",
+            "protectedSnippet": "T:System.Windows.Window",
+            "label": "T:System.Windows.Window",
+            "line": 40,
+            "column": 53
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "46776719-fa39-4c24-8de8-b46debad34d4",
+            "4e7a6fcb-9a08-48b6-b53b-d46aa6655fa2"
+          ]
+        },
+        {
+          "featureId": "Wpf",
+          "incidents": [
+            "709b45f4-1b31-4f45-972d-9d1d4337eece",
+            "3f3594d4-2b51-4224-9690-65ea32d72a51",
+            "79d14d04-5a71-4760-b939-aa394aa8e3a3",
+            "136e0a02-b3bb-46d7-9cb2-53953ac16419",
+            "573c1668-9e0e-43fa-b8f8-4894a4fc3a41",
+            "b933f084-df2b-4164-98e2-cc7c6ba1b51e",
+            "1c28e06f-d2b1-4a59-9084-fc024d148946",
+            "a6cfac93-10c4-4d92-9245-4e9fd14f48f1",
+            "35b7f68e-cd41-4750-88e8-217b760a2e37",
+            "66030e5c-c9cb-43c8-ae9a-ef6f38b144c1",
+            "42d1ba52-b0bb-45a2-bcd1-0ba8561730ec",
+            "1f0b742a-c5d7-4784-ac15-5435ece077fd",
+            "8f07b77c-6e1c-47da-83c8-1342c10288a0",
+            "8fb80936-559a-4a3d-866d-36df76f1a2a9"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 28,
+      "properties": {
+        "appName": "WPF_Globalization.Resources",
+        "projectKind": "ClassicWpf",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 111,
+        "linesOfCode": 111,
+        "totalApiScanned": 62,
+        "minLinesOfCodeToChange": 26,
+        "maxLinesOfCodeToChange": 26
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "76822591-6e5e-49b5-8635-351b6e898d4b",
+          "ruleId": "Project.0001",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj"
+          }
+        },
+        {
+          "incidentId": "45075765-54b4-4cf6-abd3-7dba6591c2ba",
+          "ruleId": "Project.0002",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+              "protected": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+            "snippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+            "protectedSnippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0-windows",
+            "properties": {
+              "CurrentTargetFramework": ".NETFramework,Version=v4.8",
+              "RecommendedTargetFramework": "net10.0-windows"
+            }
+          }
+        },
+        {
+          "incidentId": "b3ab7984-2e32-49f2-8f2e-d7cbb6eaddb1",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "M:System.Configuration.ApplicationSettingsBase.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "label": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "a076138f-b719-442c-9a0f-93dfdae8cdcd",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "T:System.Configuration.ApplicationSettingsBase"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "T:System.Configuration.ApplicationSettingsBase",
+            "label": "T:System.Configuration.ApplicationSettingsBase",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "bf84efa5-5212-49b0-9dc9-678b9296e842",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Export(typeof(ResourceDictionary))",
+              "protected": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "Export(typeof(ResourceDictionary))",
+            "protectedSnippet": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)",
+            "label": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 6,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "7cb93288-daac-4727-b39f-e5b26bd9416e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Export(typeof(ResourceDictionary))",
+              "protected": "T:System.ComponentModel.Composition.ExportAttribute"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "Export(typeof(ResourceDictionary))",
+            "protectedSnippet": "T:System.ComponentModel.Composition.ExportAttribute",
+            "label": "T:System.ComponentModel.Composition.ExportAttribute",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 6,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "c4c8fa90-be7d-4d9d-a72a-2bd65dacadf5",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ExportMetadata(\u0022Culture\u0022, \u0022fr-FR\u0022)",
+              "protected": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "ExportMetadata(\u0022Culture\u0022, \u0022fr-FR\u0022)",
+            "protectedSnippet": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)",
+            "label": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 5,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "67b7ef52-4c1f-4e42-b5a8-52958191ff3c",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ExportMetadata(\u0022Culture\u0022, \u0022fr-FR\u0022)",
+              "protected": "T:System.ComponentModel.Composition.ExportMetadataAttribute"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "ExportMetadata(\u0022Culture\u0022, \u0022fr-FR\u0022)",
+            "protectedSnippet": "T:System.ComponentModel.Composition.ExportMetadataAttribute",
+            "label": "T:System.ComponentModel.Composition.ExportMetadataAttribute",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 5,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "78bddf13-32cd-491b-804d-e9a2576437f7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\FrenchLanguage.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ffd92f00-fa01-46a4-b2dd-82a3e69746b2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\FrenchLanguage.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "label": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "64ee95e7-734a-4aae-9d57-9295253fca15",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/frenchlanguage.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\FrenchLanguage.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/frenchlanguage.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c4fb546a-4698-4cbd-b7f4-461f40fae0c3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/frenchlanguage.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\FrenchLanguage.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/frenchlanguage.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5f89adc2-7be4-4a11-a0ca-7ea005f244e6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public FrenchLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+              "protected": "M:System.Windows.ResourceDictionary.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "public FrenchLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.ResourceDictionary.#ctor",
+            "label": "M:System.Windows.ResourceDictionary.#ctor",
+            "line": 9,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "40977859-fb95-4d44-bd88-543e2f9d8b66",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public FrenchLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+              "protected": "M:System.Windows.ResourceDictionary.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "public FrenchLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.ResourceDictionary.#ctor",
+            "label": "M:System.Windows.ResourceDictionary.#ctor",
+            "line": 9,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "70e758e2-432f-4ae4-9f45-8c55dc97be96",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IComponentConnector",
+              "protected": "T:System.Windows.Markup.IComponentConnector"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\FrenchLanguage.g.i.cs",
+            "snippet": "IComponentConnector",
+            "protectedSnippet": "T:System.Windows.Markup.IComponentConnector",
+            "label": "T:System.Windows.Markup.IComponentConnector",
+            "line": 39,
+            "column": 99
+          }
+        },
+        {
+          "incidentId": "786d9e87-65f1-4eb6-8d14-1669abd922e1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ResourceDictionary",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\FrenchLanguage.xaml.cs",
+            "snippet": "ResourceDictionary",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 6,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "30d2b2dc-dddd-4b30-bb01-5960beea3863",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Export(typeof(ResourceDictionary))",
+              "protected": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "Export(typeof(ResourceDictionary))",
+            "protectedSnippet": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)",
+            "label": "M:System.ComponentModel.Composition.ExportAttribute.#ctor(System.Type)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 6,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "026c9649-620a-461c-aab5-1f71de7e182e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Export(typeof(ResourceDictionary))",
+              "protected": "T:System.ComponentModel.Composition.ExportAttribute"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "Export(typeof(ResourceDictionary))",
+            "protectedSnippet": "T:System.ComponentModel.Composition.ExportAttribute",
+            "label": "T:System.ComponentModel.Composition.ExportAttribute",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 6,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "9275aaa4-267c-4a14-9937-5dda1772a6dc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ExportMetadata(\u0022Culture\u0022, \u0022en-US\u0022)",
+              "protected": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "ExportMetadata(\u0022Culture\u0022, \u0022en-US\u0022)",
+            "protectedSnippet": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)",
+            "label": "M:System.ComponentModel.Composition.ExportMetadataAttribute.#ctor(System.String,System.Object)",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 5,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "d0a17b43-6c1e-4cd7-b457-4689d7d3081d",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.ComponentModel.Composition, 8.0.0. Add package reference to System.ComponentModel.Composition, 8.0.0",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ExportMetadata(\u0022Culture\u0022, \u0022en-US\u0022)",
+              "protected": "T:System.ComponentModel.Composition.ExportMetadataAttribute"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "ExportMetadata(\u0022Culture\u0022, \u0022en-US\u0022)",
+            "protectedSnippet": "T:System.ComponentModel.Composition.ExportMetadataAttribute",
+            "label": "T:System.ComponentModel.Composition.ExportMetadataAttribute",
+            "properties": {
+              "PackageId": "System.ComponentModel.Composition",
+              "PackageNewVersion": "8.0.0"
+            },
+            "line": 5,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "81a55e91-1ce8-4453-adfa-b155d7ca9bed",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public EnglishLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+              "protected": "M:System.Windows.ResourceDictionary.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "public EnglishLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.ResourceDictionary.#ctor",
+            "label": "M:System.Windows.ResourceDictionary.#ctor",
+            "line": 9,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "51db3ee2-9b19-43f7-99d2-0f5b13b4f7b3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "91db1b95-8a59-468a-86dd-4844d7ef51c3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "label": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7d478647-f342-4f8c-af39-f5ba4b3dd2f3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/englishlanguage.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/englishlanguage.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "33cf2a63-b56e-402a-a033-f1088ef17976",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/englishlanguage.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/WPF_Globalization.Resources;component/englishlanguage.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "62bd99a7-3516-4eb0-9339-fa49a4aab16e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public EnglishLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+              "protected": "M:System.Windows.ResourceDictionary.#ctor"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\EnglishLanguage.xaml.cs",
+            "snippet": "public EnglishLanguage()\r\n\t\t{\r\n\t\t\tInitializeComponent();\r\n\t\t}",
+            "protectedSnippet": "M:System.Windows.ResourceDictionary.#ctor",
+            "label": "M:System.Windows.ResourceDictionary.#ctor",
+            "line": 9,
+            "column": 2
+          }
+        },
+        {
+          "incidentId": "158e7554-df94-45b7-8b15-9b48f93ce2b2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IComponentConnector",
+              "protected": "T:System.Windows.Markup.IComponentConnector"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "IComponentConnector",
+            "protectedSnippet": "T:System.Windows.Markup.IComponentConnector",
+            "label": "T:System.Windows.Markup.IComponentConnector",
+            "line": 39,
+            "column": 100
+          }
+        },
+        {
+          "incidentId": "c8a374a7-5c57-401e-9b79-339a38c263ec",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WPF_Globalization.Resources\\WPF_Globalization.Resources.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ResourceDictionary",
+              "protected": "T:System.Windows.ResourceDictionary"
+            },
+            "kind": "File",
+            "path": "WPF_Globalization.Resources\\obj\\Debug\\EnglishLanguage.g.i.cs",
+            "snippet": "ResourceDictionary",
+            "protectedSnippet": "T:System.Windows.ResourceDictionary",
+            "label": "T:System.Windows.ResourceDictionary",
+            "line": 39,
+            "column": 58
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "a076138f-b719-442c-9a0f-93dfdae8cdcd",
+            "b3ab7984-2e32-49f2-8f2e-d7cbb6eaddb1"
+          ]
+        },
+        {
+          "featureId": "Wpf",
+          "incidents": [
+            "158e7554-df94-45b7-8b15-9b48f93ce2b2",
+            "70e758e2-432f-4ae4-9f45-8c55dc97be96"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "Project.0001": {
+      "id": "Project.0001",
+      "isFeature": false,
+      "description": "Project file needs to be converted to SDK-style. Modern .NET framework projects require a change in the project file format and use SDK corresponding to project flavor and functionality.",
+      "label": "Project file needs to be converted to SDK-style",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "LegacyConfiguration": {
+      "id": "LegacyConfiguration",
+      "isFeature": false,
+      "description": "Legacy XML-based configuration system (app.config/web.config) that has been replaced by a more flexible configuration model in .NET Core. The old system was rigid and XML-based. Migrate to Microsoft.Extensions.Configuration with JSON/environment variables; use System.Configuration.ConfigurationManager NuGet package as interim bridge if needed.",
+      "label": "Legacy Configuration System",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Configuration in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341702",
+          "isCustom": false
+        }
+      ]
+    },
+    "Wpf": {
+      "id": "Wpf",
+      "isFeature": false,
+      "description": "WPF APIs for building Windows desktop applications with XAML-based UI that are available in .NET on Windows. WPF provides rich desktop UI capabilities with data binding and styling. Enable Windows Desktop support: Option 1 (Recommended): Target net9.0-windows; Option 2: Add \u003CUseWindowsDesktop\u003Etrue\u003C/UseWindowsDesktop\u003E.",
+      "label": "WPF (Windows Presentation Foundation)",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "WPF on .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2342008",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
