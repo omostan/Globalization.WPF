@@ -1,0 +1,19 @@
+﻿<ResourceDictionary
+    x:Class="WPF_Globalization.Resources.FrenchLanguage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:s="clr-namespace:System;assembly=mscorlib"
+    mc:Ignorable="d">
+
+    <s:String x:Key="KeySelectLanguage">Sprache Auswählen:</s:String>
+    <s:String x:Key="KeyEmployeeName">Nom de l'employé:</s:String>
+    <s:String x:Key="KeyAddress">adresse:</s:String>
+    <s:String x:Key="KeyCountry">pays:</s:String>
+    <s:String x:Key="KeyState">état:</s:String>
+    <s:String x:Key="KeyCity">ville:</s:String>
+    <s:String x:Key="KeyPhone">Numéro de téléphone:</s:String>
+    <s:String x:Key="KeyDesignation">désignation:</s:String>
+
+</ResourceDictionary>
