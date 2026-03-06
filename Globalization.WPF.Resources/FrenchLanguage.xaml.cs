@@ -1,13 +1,13 @@
 ﻿using System.ComponentModel.Composition;
 using System.Windows;
 
-namespace WPF_Globalization.Resources
+namespace Globalization.WPF.Resources
 {
-	[ExportMetadata("Culture", "en-US")]
+	[ExportMetadata("Culture", "fr-FR")]
 	[Export(typeof(ResourceDictionary))]
-	public partial class EnglishLanguage
+	public partial class FrenchLanguage
     {
-		public EnglishLanguage()
+		public FrenchLanguage()
 		{
 			InitializeComponent();
 		}

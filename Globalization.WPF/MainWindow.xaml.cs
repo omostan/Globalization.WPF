@@ -1,12 +1,12 @@
 ﻿using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
-using WPF_Globalization.ViewModel;
+using Globalization.WPF.ViewModel;
 using System.Globalization;
 using System.Threading;
 using System.Windows.Markup;
 
-namespace WPF_Globalization
+namespace Globalization.WPF
 {
 	/// <summary>
 	/// Interaction logic for MainWindow.xaml
@@ -25,14 +25,14 @@ namespace WPF_Globalization
 		{
 			var currentResourceDictionary = (from d in BaseModel.Instance.ImportCatalog.ResourceDictionaryList
 						where d.Metadata.ContainsKey("Culture")
-						&& d.Metadata["Culture"].ToString().Equals(_vm.SelectedLanguage.Code)
+						&& d.Metadata["Culture"].ToString()!.Equals(_vm.SelectedLanguage.Code)
 						select d).FirstOrDefault();
 
             if (currentResourceDictionary == null) return;
 
             var previousResourceDictionary = (from d in BaseModel.Instance.ImportCatalog.ResourceDictionaryList
                 where d.Metadata.ContainsKey("Culture")
-                      && d.Metadata["Culture"].ToString().Equals(_vm.PreviousLanguage.Code)
+                      && d.Metadata["Culture"].ToString()!.Equals(_vm.PreviousLanguage.Code)
                 select d).FirstOrDefault();
 
             if (previousResourceDictionary == null || previousResourceDictionary == currentResourceDictionary) return;

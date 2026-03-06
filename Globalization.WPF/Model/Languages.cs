@@ -1,4 +1,4 @@
-﻿namespace WPF_Globalization.Model
+﻿namespace Globalization.WPF.Model
 {
 	public class Languages
 	{

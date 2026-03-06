@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
-using WPF_Globalization.Model;
+using Globalization.WPF.Model;
 
-namespace WPF_Globalization.ViewModel
+namespace Globalization.WPF.ViewModel
 {
 	public class MainWindowViewModel : ViewModelBase
 	{

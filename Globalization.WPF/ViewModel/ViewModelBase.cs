@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel;
 
-namespace WPF_Globalization.ViewModel
+namespace Globalization.WPF.ViewModel
 {
 	public class ViewModelBase : INotifyPropertyChanged
     {

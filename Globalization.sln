@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.3.11520.95
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF_Globalization", "WPF_Globalization\WPF_Globalization.csproj", "{BDB3E1F6-530C-4DE5-BC38-AAA2087BACF4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Globalization.WPF", "Globalization.WPF\Globalization.WPF.csproj", "{BDB3E1F6-530C-4DE5-BC38-AAA2087BACF4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF_Globalization.Resources", "WPF_Globalization.Resources\WPF_Globalization.Resources.csproj", "{93DF2CB1-0922-4FD9-9FF2-71C3E57C49BC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Globalization.WPF.Resources", "Globalization.WPF.Resources\Globalization.WPF.Resources.csproj", "{93DF2CB1-0922-4FD9-9FF2-71C3E57C49BC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

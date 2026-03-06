@@ -1,11 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 using System.ComponentModel.Composition;
 using System.Windows;
 
-namespace WPF_Globalization.ViewModel
+namespace Globalization.WPF.ViewModel
 {
 	public class ImportModule
 	{

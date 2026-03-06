@@ -5,9 +5,9 @@ using System.Threading;
 using System.Globalization;
 using System.ComponentModel.Composition;
 using System.ComponentModel.Composition.Hosting;
-using WPF_Globalization.ViewModel;
+using Globalization.WPF.ViewModel;
 
-namespace WPF_Globalization
+namespace Globalization.WPF
 {
 	/// <summary>
 	/// Interaction logic for App.xaml
@@ -46,7 +46,7 @@ namespace WPF_Globalization
 				Thread.CurrentThread.CurrentUICulture = cultureInfo;
 				var dictionary = (from d in BaseModel.Instance.ImportCatalog.ResourceDictionaryList
 								  where d.Metadata.ContainsKey("Culture")
-								  && d.Metadata["Culture"].ToString().Equals(cultureCode)
+								  && d.Metadata["Culture"].ToString()!.Equals(cultureCode)
 								  select d).FirstOrDefault();
 				if (dictionary?.Value != null)
 				{
